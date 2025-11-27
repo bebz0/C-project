@@ -1,0 +1,9 @@
+{
+  "files.associations": {
+    "stdio.h": "c",
+    "complex.h": "c",
+    "iostream": "cpp",
+    "complex": "cpp",
+    "functional": "cpp"
+  }
+}
